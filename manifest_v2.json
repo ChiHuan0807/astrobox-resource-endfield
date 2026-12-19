@@ -6,7 +6,8 @@
     "description": "「帝江号终端」是一套以《明日方舟：终末地》为灵感设计的手环图标包。以深邃的纯黑为底，融入地形等高线与金属质感的渐变描边，搭配灰白色图形和标志性的明黄色点缀，将终末地独有的工业设计美学延续至腕间。每一次抬腕，都是与塔卫二的又一次连接。",
     "preview": [
       "media/cover.webp",
-      "media/cover2.webp"
+      "media/cover2.webp",
+      "media/cover3.png"
     ],
     "icon": "media/Logo 1.webp",
     "cover": "media/cover.webp",
@@ -17,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "推荐资源:环上终末地",
+      "url": "https://abox.run/open?source=resv2&id=icu.sxm2027.endfield&provider=OfficialV2",
+      "icon": "download"
+    }
+  ],
   "downloads": {
     "xmb11": {
       "version": "1.0.0",
@@ -27,6 +34,21 @@
     "xmb11nfc": {
       "version": "1.0.0",
       "file_name": "downloads/endfiled-xmb11nfc.crpack",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/帝江号终端-10.crpack",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/帝江号终端-10-xmb10nfc.crpack",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/帝江号终端-10P.crpack",
       "versionCode": 1
     }
   },
